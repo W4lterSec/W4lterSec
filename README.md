@@ -44,16 +44,6 @@ Instalación, selección de módulos y comprobación de peticiones con Tor. Guí
 | Logs, detección y respuesta a incidentes como áreas de aprendizaje | Reconocimiento, acceso inicial y escalada de privilegios |
 | <a href="https://github.com/W4lterSec/cybersecurity-labs/tree/main/blue-team"><img src="https://img.shields.io/badge/EXPLORAR_BLUE_TEAM_%E2%86%92-2563eb?style=for-the-badge" alt="Explorar Blue Team →" width="300" height="54"></a> | <a href="https://github.com/W4lterSec/cybersecurity-labs/tree/main/red-team"><img src="https://img.shields.io/badge/EXPLORAR_RED_TEAM_%E2%86%92-dc2626?style=for-the-badge" alt="Explorar Red Team →" width="300" height="54"></a> |
 
-## 🧪 Proyectos
-
-### 🛡️ W4lterSec · Laboratorio SOC
-
-**Del evento a la investigación.** Proyecto personal y controlado con Kali Linux, T-Pot/Cowrie, Wazuh y DFIR-IRIS. Correlación de una sesión SSH, análisis de eventos, triage y escalado documentado.
-
-[![Laboratorio SOC · Correlación en Wazuh y T-Pot](https://raw.githubusercontent.com/W4lterSec/cybersecurity-labs/main/proyectos/laboratorio-soc/assets/images/02-correlacion.jpg)](https://w4ltersec.github.io/cybersecurity-labs/proyectos/laboratorio-soc/)
-
-[**▶ Ver los vídeos y explorar el proyecto**](https://w4ltersec.github.io/cybersecurity-labs/proyectos/laboratorio-soc/) · [Documentación y análisis](https://github.com/W4lterSec/cybersecurity-labs/tree/main/proyectos/laboratorio-soc)
-
 ## 🔵 Proyecto Blue Team
 
 ### 🍯 T-Pot · Estudio del comportamiento de atacantes
@@ -198,4 +188,5 @@ Writeup de una cadena de explotación desde una subida de archivos hasta el cont
 ---
 
 <p align="center"><strong>Aprender. Investigar. Documentar.</strong><br/>🔵 Blue Team &nbsp;|&nbsp; 🔴 Red Team</p>
+
 
